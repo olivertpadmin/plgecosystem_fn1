@@ -1,5 +1,11 @@
 node_modules/
 .env
+.env.*
 .next/
 dist/
 build/
+out/
+.cache/
+.turbo/
+coverage/
+.DS_Store
